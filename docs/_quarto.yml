@@ -7,8 +7,13 @@ website:
   repo-url: https://github.com/coatless-quarto/toggle/
   repo-actions: [edit, issue]
   sidebar:
-    logo: "toggle-animated-logo.svg"
-    logo-alt: "Toggle extension logo"
+    logo:
+      light:
+        path: "toggle-animated-logo.svg"
+        alt: "Toggle extension logo"
+      dark:
+        path: "toggle-animated-logo-dark.svg"
+        alt: "Toggle extension logo"
     style: "floating"
     search: true
     tools:
